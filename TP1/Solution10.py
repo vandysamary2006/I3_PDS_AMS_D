@@ -41,3 +41,4 @@ for n in range(4, 10001, 2):
         print("Counter-example:", n)
         break
 print("Goldbach holds for every even number from 4 to 10000:", all_ok)
+
